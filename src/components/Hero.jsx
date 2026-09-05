@@ -181,7 +181,7 @@ function HeroBackground() {
 }
 export default function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden px-6 pb-24 pt-14 md:pt-20">
+    <section id="home" className="relative overflow-hidden px-6 pb-10 pt-14 md:pt-20">
       <HeroBackground />
 
       {/* "Scroll Down" vertical indicator — left edge, desktop only */}
@@ -303,14 +303,14 @@ export default function Hero() {
       </div>
 
       {/* Stats bar */}
-      <Reveal delay={250} className="surface mx-auto mt-12 grid max-w-6xl grid-cols-2 gap-6 rounded-2xl p-6 shadow-sm sm:grid-cols-4">
+      <Reveal delay={250} className="surface mx-auto mt-8 grid max-w-6xl grid-cols-2 gap-6 rounded-2xl p-6 shadow-sm sm:grid-cols-4">
         {STATS.map((stat) => (
           <StatCard key={stat.label} stat={stat} />
         ))}
       </Reveal>
 
       {/* mouse scroll indicator — bottom center, matches the reference */}
-      <div className="mt-10 hidden justify-center md:flex">
+      <div className="mt-6 hidden justify-center md:flex">
         <a href="#about" aria-label="Scroll to About section" className="flex flex-col items-center gap-2 text-slate-400 dark:text-slate-500">
           <MouseScroll className="h-7 w-7 animate-bounce" />
           <ChevronDown className="h-4 w-4" />

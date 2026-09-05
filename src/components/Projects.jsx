@@ -17,7 +17,7 @@ export default function Projects() {
       : projects.filter((p) => p.category === filter);
 
   return (
-    <section id="projects" className="px-6 py-16">
+    <section id="projects" className="px-6 py-10">
       <div className="mx-auto max-w-6xl">
 
         {/* Heading */}

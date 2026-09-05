@@ -51,7 +51,7 @@ export default function Skills() {
   const [active, setActive] = useState(CATEGORIES[0]);
 
   return (
-    <section id="skills" className="px-6 py-16">
+    <section id="skills" className="px-6 py-10">
       <div className="mx-auto max-w-6xl">
         <Reveal>
           <h2 className="font-display text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">

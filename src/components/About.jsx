@@ -2,7 +2,7 @@ import Reveal from "../revel.jsx";
 
 export default function About() {
   return (
-    <section id="about" className="px-6 py-16">
+    <section id="about" className="px-6 py-0">
       <div className="mx-auto max-w-6xl">
 
         <Reveal>
