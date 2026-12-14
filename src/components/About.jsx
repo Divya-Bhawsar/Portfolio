@@ -26,23 +26,27 @@ export default function About() {
               <p>
                 I enjoy building responsive, user-friendly and practical web
                 applications using both frontend and backend technologies. I
-                like working with databases, APIs and modern web interfaces
-                to turn real-world requirements into useful solutions.
+                like working with databases, APIs, modern web interfaces, and
+                Generative AI to turn real-world ideas into useful solutions.
               </p>
 
               <p>
-                Recently, I developed <strong className="text-brand-purple">
-                Alumni Connect
-              </strong>, a real-world live project for my college to help
-                manage and connect alumni through features such as alumni
-                registration, profiles, events, jobs, communication and
-                administration.
+                Most recently, I built{" "}
+                <strong className="text-brand-purple">Vidya Motion</strong>, an
+                AI-powered educational motion graphics generator built with
+                Next.js 15, TypeScript, Google Gemini API, Remotion, Edge-TTS,
+                FFmpeg, and MongoDB Atlas that transforms STEM concepts into
+                60–90 second vertical animated explainer videos. Previously, I
+                also developed{" "}
+                <strong className="text-brand-pink">Alumni Connect</strong> for
+                my college to help manage alumni profiles, events, jobs, and
+                communication.
               </p>
 
               <p>
-                I am continuously improving my development skills and looking
-                for opportunities where I can learn, contribute and grow as a
-                Full Stack Web Developer.
+                I am continuously improving my skills in full-stack development
+                and AI integration, and I'm looking for opportunities where I
+                can learn, contribute, and grow as a Full Stack Web Developer.
               </p>
 
             </div>
@@ -73,7 +77,7 @@ export default function About() {
                   Focus
                 </span>
                 <span className="font-medium text-slate-800 dark:text-slate-100">
-                  Full Stack Development
+                  Full Stack &amp; AI Apps
                 </span>
               </li>
 
@@ -82,7 +86,7 @@ export default function About() {
                   Recent Project
                 </span>
                 <span className="font-medium text-slate-800 dark:text-slate-100">
-                  Alumni Connect
+                  Vidya Motion
                 </span>
               </li>
 

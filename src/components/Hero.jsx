@@ -7,10 +7,18 @@ import education from "../data/education.js";
 import Reveal from "../revel.jsx";
 import useCountUp from "../usecountup.js";
 
-const ROLES = ["Full Stack Web Developer", "React Developer", "Problem Solver", "Python developer", "PHP Developer"];
+const ROLES = [
+  "Full Stack Web Developer",
+  "AI Full-Stack Developer",
+  "GenAI Developer",
+  "React Developer",
+  "Python Developer",
+  "PHP Developer",
+  "Problem Solver",
+];
 
 const STATS = [
-  { icon: Rocket, label: "Projects Completed", sub: "Real-world solutions", end: 4, suffix: "+" },
+  { icon: Rocket, label: "Projects Completed", sub: "Real-world solutions", end: 5, suffix: "+" },
   { icon: Calendar, label: "Years of Learning", sub: "Continuous growth", end: 2, suffix: "+" },
   { icon: Code, label: "Technologies", sub: "Always exploring", end: 10, suffix: "+" },
   { icon: Heart, label: "Problem Solver", sub: "Love to code", text: "Passionate" },
@@ -212,7 +220,7 @@ export default function Hero() {
           </p>
 
           <p className="mt-5 max-w-md text-slate-600 dark:text-slate-400">
-            I build responsive, user-friendly and scalable web applications
+            I build responsive, AI-powered, and scalable web applications
             that solve real-world problems.
           </p>
 
@@ -224,7 +232,7 @@ export default function Hero() {
               <Rocket className="h-4 w-4" /> View My Work
             </a>
             <a
-              href="/Divya bhawsar.pdf"
+              href="/Divya_bhawsar_full-resume.pdf"
               download="Divya_Bhawsar.pdf"
               className="group inline-flex items-center gap-2 rounded-xl border border-slate-300 dark:border-white/15 px-6 py-3 text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors hover:bg-slate-100 dark:hover:bg-white/5"
             >

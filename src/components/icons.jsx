@@ -142,6 +142,18 @@ export const ChevronDown = (props) => (
   </svg>
 );
 
+export const ChevronLeft = (props) => (
+  <svg viewBox="0 0 24 24" {...base} {...props}>
+    <path d="m15 18-6-6 6-6" />
+  </svg>
+);
+
+export const ChevronRight = (props) => (
+  <svg viewBox="0 0 24 24" {...base} {...props}>
+    <path d="m9 18 6-6-6-6" />
+  </svg>
+);
+
 export const Diamond = (props) => (
   <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" {...props}>
     <path d="M12 2 3 12l9 10 9-10Z" />

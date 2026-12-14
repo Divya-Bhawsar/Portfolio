@@ -42,6 +42,15 @@ h1, h2, h3, h4 {
   @apply bg-base-lightcard dark:bg-base-darkcard border border-slate-200 dark:border-white/10;
 }
 
+/* Hide scrollbars for horizontal carousels while keeping scroll functional */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 /* Visible keyboard focus for accessibility */
 a:focus-visible,
 button:focus-visible,
