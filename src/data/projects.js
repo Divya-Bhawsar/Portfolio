@@ -21,7 +21,7 @@ const projects = [
     category: "React Native",
     image: "/projects/alumni-connect.jpg",
     gradient: "from-indigo-600 via-purple-600 to-pink-500",
-    liveDemo: "#",
+    liveDemo: "https://svimaa.svimi.org/",
     github: "https://github.com/Divya-Bhawsar/Alumni-connect",
     featured: true,
   },
